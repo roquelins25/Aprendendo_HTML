@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>Aprendendo a Fazer Formularios</h1>
+    <p>Objetivo geral é rever tags HTML, entender 
+    como funciona os Formularios e como é enviada para chegar ate o servidor</p>
+    <ul>
+        <li><a href="#TagForm">Tag Form</a></li>
+        <li><a href="#TagInout">Tag Input</a></li>
+    </ul>
+    
+    
+    <h2 id="TagForm">Tag Form</h2>
+    <form name="signup" action="#" method="post" target="_self" autocomplete="off" onsubmit="alert('Formulário enviado!');">
+        <label>Nome: </label><input type="text" name="nome" id="nome" placeholder="Digite seu nome"><br>
+        <label>Idade: </label><input type="number" name="idade" id="idade" placeholder="Digite sua idade"><br>
+        <label>Email: </label><input type="email" name="email" id="email" placeholder="Digite seu email"><br>
+        <label>Password: </label><input type="password" name="senha" id="senha" placeholder="**********"><br>
+        <button type="submit">Submit</button><br>
+    </form>
+    <h2 id="TagInput"> Tag Input</h2>
+    <form name="input">
+        <label>text: </label><input type="text" name="nome" id="nome" placeholder="Digite seu nome"><br>
+        <label>Email: </label><input type="email" name="email" id="email" placeholder="Digite seu email"><br>
+        <label>number: </label><input type="number" name="idade" id="idade" placeholder="Digite sua idade" min="0" max="99"><br>
+        <label>Password: </label><input type="password" name="senha" id="senha" placeholder="**********"><br>
+        <label>Button: </label><input type="button" value="Enviar"><br>
+        <label>Checkbox: </label><input type="checkbox" name="checkbox" id="checkbox"><br>
+        <label>Radio: </label><input type="radio" name="sim" id="radio">sim<input type="radio" name="sim" id="radio">Não<br>
+        <label>File: </label><input type="file" name="file" id="file" multiple><br>
+        <label>Data: </label><input type="date" name="data" id="data"><br>
+        <label>Color: </label><input type="color" name="color" id="color"><br>
+        <label>Range: </label><input type="range" name="range" id   ="range" min="0" max="10"><br>
+        <label>Time: </label><input type="time" name="time" id="time"><br>
+        <label>Url: </label><input type="url" name="url" id ="url" placeholder="http://"><br>
+        <label>Search: </label><input type="search" name="search" id="search" placeholder="O que deseja buscar?"><br>
+        <label>Submit: </label><input type="submit" value="Enviar"><br>
+        <label>Reset: </label><input type="reset" value="Limpar"><br>
+        <label>Month: </label><input type="month" name="month" id="month"><br>
+    </form>
+
+</body>
+</html>
