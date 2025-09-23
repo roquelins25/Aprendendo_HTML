@@ -12,6 +12,7 @@
     <ul>
         <li><a href="#TagForm">Tag Form</a></li>
         <li><a href="#TagInout">Tag Input</a></li>
+        <li><a href="#CheckboxRadio">Tag Checkbox e Radio Button</a></li>
     </ul>
     
     
@@ -44,5 +45,34 @@
         <label>Month: </label><input type="month" name="month" id="month"><br>
     </form>
 
+    <form id="Pizziaria" method="post">
+        <h3 id="CheckboxRadio">Checkbox e Radio Box</h3>
+        <p>Quais Opções Gostaria?</p>
+        <input type="checkbox" name="opcional[]" value="Queijo"> + Queijo <br>
+        <input type="checkbox" name="opcional[]" value="Calabresa"> + Calabresa <br>
+        <input type="checkbox" name="opcional[]" value="Bacon"> + Bacon <br>
+        <input type="checkbox" name="opcional[]" value="Frango"> + Frango <br>
+        <input type="checkbox" name="opcional[]" value="Catupiry"> + Catupiry <br>
+        <p>*<strong>Importante: </strong>Quando for fazer im checkbox com varios valores a marcar, <br>
+            Colocar [ ] no nome para o backend, isso mostra que é uma lista [ ] <br>
+            Tambem é importante colocar o method do form para POST para o backend entender que esta recebendo essa requisição*</p>
+        <p>Borda Recheada?</p>
+        <input type="radio" name="borda" value="sim">Sim <br>
+        <input type="radio" name="borda" value="nao">Não <br>
+        <p>Bebidas?</p>
+        <li>
+            <ul><input type="radio" name="Refrigerante"> Coca - Cola</ul>
+            <ul><input type="radio" name="Refrigerante"> Sprite</ul>
+            <ul><input type="radio" name="Refrigerante"> Pepsi</ul>
+        </li>
+
+        <button type="button"> clicavel</button> <br>
+        <p>Cria um Botão clicavel</p><br>
+        <button type="reset">Reset</button>
+        <p>O button reset serve para limpar o formulario aonde ele esta alocado</p><br>
+        <button type="submit"> Enviar </button> <br>
+        <p>Serve para Enviar as informações, importante para usar para validar o campo</p>
+
+    </form>
 </body>
 </html>
